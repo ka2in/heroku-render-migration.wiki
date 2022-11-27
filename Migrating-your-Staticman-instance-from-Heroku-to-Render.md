@@ -53,9 +53,9 @@ Starting November 28, 2022, Heroku will [stop offering free product plans](https
 
 Render will deploy your instance as a web service and a corresponding entry will then appear on the dashboard.
 
-16. Adjust your webhook URL **{STATICMAN_BASE_URL}/v1/webhook** to point to your new instance on Render (e.g. https://yourstaticmaninstance.render.com/v1/webhook).
+16. Adjust your webhook URL **{STATICMAN_BASE_URL}/v1/webhook** to point to your new instance on Render (e.g. https://yourstaticmaninstance.onrender.com/v1/webhook).
 
-17. Change the URL you're pointing to for the POST requests in your form (`<form method="POST" action="https://yourstaticmaninstance.render.com/v3/entry/github/youraccount/staticman/gh-pages/comments">`)
+17. Change the URL you're pointing to for the POST requests in your form (`<form method="POST" action="https://yourstaticmaninstance.onrender.com/v3/entry/github/youraccount/staticman/gh-pages/comments">`)
 
 You should now be getting comments submitted on your page through Staticman's API.
 
