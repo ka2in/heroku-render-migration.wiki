@@ -57,5 +57,5 @@ Render will deploy your instance as a web service and a corresponding entry will
 
 17. Change the URL you're pointing to for the POST requests in your form (`<form method="POST" action="https://yourstaticmaninstance.onrender.com/v3/entry/github/youraccount/staticman/gh-pages/comments">`)
 
-You should now be getting comments submitted on your page through Staticman's API.
+Congratulations! 🎉 You should now be getting comments submitted on your page through Staticman's API.
 
